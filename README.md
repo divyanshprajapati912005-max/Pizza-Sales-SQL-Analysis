@@ -19,7 +19,7 @@ Pizza-Sales-SQL-Analysis/
 │   ├── order_details.csv
 │   ├── pizzas.csv
 │   └── pizza_types.csv
-├── queries.sql
+├── query.sql
 └── README.md
 ```
 
