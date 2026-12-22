@@ -78,7 +78,7 @@ All 4 CSV datasets are stored in the `datasets/` folder with 0 null values and 0
 
 ### 4. Top 3 Revenue-Generating Pizzas per Category
 
-*(Calculated by joining `order_details`, `pizzas`, and `pizza_types`, rounding revenue to the nearest dollar, and ranking within each category via `RANK() OVER (PARTITION BY category ORDER BY revenue DESC)`)*
+*(Calculated by joining `order_details`, `pizzas`, and `pizza_types`, rounding revenue to the two decimal place, and ranking within each category via `RANK() OVER (PARTITION BY category ORDER BY revenue DESC)`)*
 
 | Category | #1 (Revenue) | #2 (Revenue) | #3 (Revenue) |
 | :--- | :--- | :--- | :--- |
