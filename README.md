@@ -29,7 +29,7 @@ All 4 CSV datasets are stored in the `datasets/` folder with 0 null values and 0
 
 | Table           | Rows    | Columns                                                | Primary / Foreign Keys    |
 | :-------------  | ---:    | :--------------------------------------------------    | :-----------------          |
-| `orders`        | 21,350  | `order_id`, `date`, `time`                             | **PK:** `order_id`             |
+| `orders`        | 21,350  | `order_id`, `order_date`, `order_time`                             | **PK:** `order_id`             |
 | `order_details` | 48,620  | `order_details_id`, `order_id`, `pizza_id`, `quantity` | **PK:** `order_details_id` \| **FK:** `order_id` → `orders`, `pizza_id` → `pizzas` |
 | `pizzas`        | 96      | `pizza_id`, `pizza_type_id`, `size`, `price`           | **PK:** `pizza_id` \| **FK:** `pizza_type_id` → `pizza_types` |
 | `pizza_types`   | 32      | `pizza_type_id`, `name`, `category`, `ingredients`     | **PK:** `pizza_type_id` |
